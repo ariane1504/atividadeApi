@@ -1,4 +1,4 @@
-// servico.js
+
 import colecaoUf from './Dados/dados.js';
 
 export const buscarUfs = () => {

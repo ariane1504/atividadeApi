@@ -3,7 +3,7 @@ import { buscarUfsPorId, buscarUfs, buscarUfsPorNome, buscarUfsPorSigla } from "
 
 const app = express();
 
-// Rota para buscar todas as UFs ou por nome
+
 app.get('/ufs', (req, res) => {
     const nomeUf = req.query.nome;
     let resultado = nomeUf ? buscarUfsPorNome(nomeUf) : buscarUfs();
@@ -15,7 +15,7 @@ app.get('/ufs', (req, res) => {
     }
 });
 
-// Rota para buscar UF por ID
+
 app.get('/ufs/id/:iduf', (req, res) => {
     const id = parseInt(req.params.iduf);
 
@@ -32,7 +32,6 @@ app.get('/ufs/id/:iduf', (req, res) => {
     }
 });
 
-// Rota para buscar UF por sigla
 app.get('/ufs/sigla/:sigla', (req, res) => {
     const sigla = req.params.sigla.toUpperCase();
     const resultado = buscarUfsPorSigla(sigla);
@@ -44,7 +43,7 @@ app.get('/ufs/sigla/:sigla', (req, res) => {
     }
 });
 
-// Inicialização do servidor
+
 app.listen(8080, () => {
-    console.log(`🚀 Servidor rodando na porta 8080 - ${new Date().toLocaleString()}`);
+    console.log(` Servidor rodando na porta 8080 - ${new Date().toLocaleString()}`);
 });
