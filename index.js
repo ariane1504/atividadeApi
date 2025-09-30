@@ -4,7 +4,7 @@ buscarUfs,
 buscarUfsPorId,
 buscarUfsPorNome,
 buscarUfsPorSigla
-} from "./Servico/servico.js";
+} from "./servico/servico.js";
 
 const app = express();
 const PORT = 8080;
