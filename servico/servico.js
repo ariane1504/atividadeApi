@@ -1,9 +1,6 @@
+import colecaoUf from "./Dados/dados.js";  // ⬅ sobe uma pasta para acessar Dados
 
-import colecaoUf from './Dados/dados.js';
-
-export const buscarUfs = () => {
-    return colecaoUf;
-};
+export const buscarUfs = () => colecaoUf;
 
 export const buscarUfsPorNome = (nomeUf) => {
     return colecaoUf.filter(uf => uf.nome.toLowerCase().includes(nomeUf.toLowerCase()));

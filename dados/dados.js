@@ -1,4 +1,3 @@
-
 const colecaoUf = [
     { id: 1, uf: "AC", nome: "Acre" },
     { id: 2, uf: "AL", nome: "Alagoas" },
